@@ -23,4 +23,4 @@ Claude ran the checks in [TESTING.md](TESTING.md). They compare the app's result
 
 ## 5. How the app was tested
 
-Unit tests, live API checks and browser checks with a simulated API. [TESTING.md](TESTING.md) has the details and lists what was not checked.
+Unit tests, live API checks, browser checks with a simulated API, and checks of the deployed site. [TESTING.md](TESTING.md) has the details and lists what was not checked.

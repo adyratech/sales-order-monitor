@@ -40,19 +40,27 @@ The built app ran in Chromium. A test script outside this repository answered th
 | No sideways page scroll at 320, 390, 768, 1024 and 1280 px | Pass |
 | Only GET requests, each with the key header | Pass |
 
-## 4. Not checked yet
+## 4. The deployed site with live data
 
-- The deployed site, with its console and network requests.
-- The full screens with live data. Sections 2 and 3 cover the two halves separately.
+Run on https://adyratech.github.io/sales-order-monitor/ in a desktop browser.
+
+| Check | Result |
+| --- | --- |
+| KPIs | 1,200 total, 420 open, 660 completed, 120 cancelled, value 998,244.30. Same as section 2 |
+| Newest orders and orders by status | Real API records and counts |
+| Page 2 | Rows 26–50 of 1,200 |
+| Typing `Siti` quickly | One request, 120 orders |
+| `Siti` + `B20` + `Open order` | 6 orders, all correct |
+| Search `zzzz`, then clear | Empty state, then all 1,200 orders |
+| Sort by amount | Lowest amount first |
+| Simulated network failure, then "Try again" | Error state, then the data came back |
+| Request methods used by the app | GET only |
+| Console | No messages |
+
+This test found one layout problem: near 1024 px wide, order numbers broke onto two lines. It was fixed by moving to the top navigation at 1100 px and widening the column.
+
+## 5. Not checked yet
+
 - Real phones and tablets. Only browser window sizes were used.
 - Safari and Firefox.
 - A screen reader.
-
-## Checks for the deployed site
-
-1. Open the public address. The KPIs should match section 2.
-2. Open Sales orders. Search `Siti`, choose `B20` and `Open order`. There should be 6 orders.
-3. Search `zzzz` to see the empty state, then clear it.
-4. Turn off the network in the browser tools and press Refresh to see the error state.
-5. In the Network tab, check that requests are GET (or OPTIONS). In the Console, check that there are no errors.
-6. Open it on a real phone.
