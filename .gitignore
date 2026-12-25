@@ -1,0 +1,8 @@
+node_modules
+dist
+*.log
+.DS_Store
+# Secret environment files. Only the blank .env.example is committed.
+.env
+.env.*
+!.env.example
