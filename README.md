@@ -2,7 +2,7 @@
 
 A small web app that helps a sales team follow sales orders across branches. It reads all its data from the assessment's read-only API.
 
-**Live app:** not deployed yet
+**Live app:** https://adyratech.github.io/sales-order-monitor/
 
 ## What it does
 
